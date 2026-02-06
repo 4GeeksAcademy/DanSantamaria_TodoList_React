@@ -1,11 +1,81 @@
-/* 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+body {
+  font-family: system-ui, sans-serif;
+  color: #fafafa;
+  background-color: #a6ddf0;
+  line-height: 1.5;
+}
 
-*/
+h1 {
+  margin-bottom: 30px;
+  color: #a6ddf0;
+}
+
+input {
+  background-color: #2e3055;
+  color: #fafafa;
+  border: none;
+  border-radius: 50px;
+  padding: 5px;
+  padding-left: 15px;
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+input::placeholder {
+  color: #a6ddf0;
+  font-size: 12px;
+}
+
+.formContainer {
+  text-align: center;
+  margin: auto;
+  margin-top: 10vh;
+  padding: 5%;
+  max-width: 50vh;
+  background-color: #454785;
+  border-radius: 50px 0px 0px 0px;
+
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li.taskItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 10px;
+  background-color: #8586a9;
+  position: relative;
+  margin-bottom: 7px;
+  padding: 3%;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.deleteBtn {
+  background: none;
+  border: none;
+  color: #a6ddf0;
+  cursor: pointer;
+  font-size: 15px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+li.taskItem:hover .deleteBtn {
+  opacity: 1;
+}
+
+p {
+  color: #a6ddf0;
+  font-style: italic;
+  font-size: 14px;
+}
